@@ -1,0 +1,28 @@
+YarnPnpZip 1.0.0
+================
+
+Initial release.
+
+YarnPnpZip lets Sublime Text and LSP open Yarn Berry Plug'n'Play package files reported as ZipFS-style paths.
+
+Highlights:
+
+- Opens direct zip: paths, Sublime-normalized /zip: paths, and encoded
+  file:///zip%3A/... URIs.
+- Integrates with LSP Go to Definition for Yarn PnP zip-backed packages.
+- Resolves Yarn .yarn/__virtual__ archive paths to their real .yarn/cache zip
+  archives.
+- Extracts full package archives to support relative imports inside package
+  declarations.
+- Prefetches package dependencies from the same Yarn cache.
+- Adds a Command Palette entry: YarnPnpZip: Clear Cache.
+
+Settings:
+
+- max_file_size: maximum individual extracted file size in bytes. Use 0 to
+  disable the limit.
+- dependency_depth: dependency prefetch depth. Use 0 to disable dependency
+  extraction; 1 extracts direct dependencies.
+- max_cache_size: maximum YarnPnpZip cache size in bytes. Least-recently-used
+  package cache folders are evicted after extraction. Use 0 to disable
+  automatic eviction.

@@ -1,0 +1,14 @@
+{
+    // Reject individual files larger than this many bytes when extracting from
+    // zip archives. Set to 0 to disable the limit.
+    "max_file_size": 52428800,
+
+    // Extract direct package dependencies from the same Yarn cache into the
+    // opened package cache root. Set to 0 to disable dependency extraction.
+    "dependency_depth": 1,
+
+    // Keep YarnPnpZip's cache below this many bytes by evicting the least
+    // recently used package cache folders after extraction. Set to 0 to disable
+    // automatic cache eviction.
+    "max_cache_size": 1073741824
+}

@@ -1,0 +1,15 @@
+YarnPnpZip
+==========
+
+Thank you for installing YarnPnpZip.
+
+YarnPnpZip lets Sublime Text open Yarn Berry Plug'n'Play ZipFS paths returned by language servers, including paths such as:
+
+    zip:/zip:/path/to/.yarn/cache/package.zip/node_modules/package/index.d.ts
+    file:///zip%3A/path/to/.yarn/cache/package.zip/node_modules/package/index.d.ts
+
+The package extracts Yarn PnP zip-backed package files into Sublime's cache directory and opens cached files as read-only.
+
+Settings are stored in:
+
+    YarnPnpZip.sublime-settings

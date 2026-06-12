@@ -1,0 +1,6 @@
+[
+    {
+        "caption": "YarnPnpZip: Clear Cache",
+        "command": "yarn_pnp_zip_clear_cache"
+    }
+]
